@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 640" width="1280" height="640" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+  <title>Beimer Campos: Eurus, fingerward and Forjandi</title>
+  <defs>
+    <linearGradient id="wind" x1="0" x2="1"><stop offset="0" stop-color="#2ecca4"/><stop offset=".5" stop-color="#ff5c8a"/><stop offset="1" stop-color="#8f7bff"/></linearGradient>
+    <clipPath id="r11"><rect width="44" height="44" rx="11"/></clipPath>
+    <g id="fp" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/>
+    </g>
+    <symbol id="fj" viewBox="7 8 165 165">
+      <path d="M117.794 67.8822C128.729 56.9475 146.458 56.9475 157.392 67.8822L160.221 70.7107C171.155 81.6453 171.155 99.374 160.221 110.309L157.392 113.137C146.458 124.072 128.729 124.072 117.794 113.137L97.2882 92.631C96.1166 91.4594 96.1166 89.5599 97.2882 88.3883L117.794 67.8822Z"/>
+      <path d="M112.137 118.794C123.072 129.729 123.072 147.457 112.137 158.392L109.309 161.22C98.3739 172.155 80.6453 172.155 69.7106 161.22L66.8822 158.392C55.9475 147.457 55.9475 129.729 66.8822 118.794L87.3883 98.2878C88.5599 97.1162 90.4594 97.1162 91.6309 98.2878L112.137 118.794Z"/>
+      <path d="M66.8825 62.2254C55.9478 51.2907 55.9478 33.5621 66.8825 22.6274L69.7109 19.799C80.6456 8.86428 98.3742 8.86428 109.309 19.799L112.137 22.6274C123.072 33.5621 123.072 51.2907 112.137 62.2254L91.6312 82.7315C90.4597 83.903 88.5602 83.903 87.3886 82.7315L66.8825 62.2254Z"/>
+      <path d="M61.2257 113.137C50.2911 124.072 32.5624 124.072 21.6278 113.137L18.7993 110.309C7.86466 99.374 7.86466 81.6453 18.7993 70.7107L21.6278 67.8822C32.5624 56.9476 50.2911 56.9476 61.2257 67.8822L81.7318 88.3883C82.9034 89.5599 82.9034 91.4594 81.7318 92.631L61.2257 113.137Z"/>
+    </symbol>
+    <path id="star" d="M0-7C.6-2 2-.6 7 0 2 .6.6 2 0 7-.6 2-2 .6-7 0-2-.6-.6-2 0-7Z"/>
+  </defs>
+  <style>
+    .fb { transform-box: fill-box; transform-origin: center; }
+    .f1 { animation: bob 7s ease-in-out infinite; }
+    .f2 { animation: bob 6s ease-in-out -2s infinite; }
+    .f3 { animation: bob 8s ease-in-out -4s infinite; }
+    .wb { animation: wave 1.1s ease-in-out infinite alternate; }
+    .p { opacity: 0; animation: rise linear infinite; }
+    .pulse { animation: pulse 2.4s ease-out infinite; }
+    .dot { animation: blink 1.6s ease-in-out infinite; }
+    .pop { animation: pop 2.4s ease-in-out infinite; }
+    .spin { animation: spin 6s cubic-bezier(.7,0,.2,1) infinite; }
+    .tw { animation: blink 3s ease-in-out infinite; }
+    @keyframes bob { 50% { transform: translateY(-11px); } }
+    @keyframes wave { from { transform: scaleY(.3); } to { transform: scaleY(1); } }
+    @keyframes rise { 0% { opacity: 0; transform: translateY(24px); } 25%, 70% { opacity: .7; } 100% { opacity: 0; transform: translateY(-46px); } }
+    @keyframes pulse { from { transform: scale(.55); opacity: .4; } to { transform: scale(1.5); opacity: 0; } }
+    @keyframes blink { 50% { opacity: .25; } }
+    @keyframes pop { 0%, 60%, 100% { transform: scale(1); } 72% { transform: scale(1.28); } }
+    @keyframes spin { 0%, 55% { transform: rotate(0); } 100% { transform: rotate(90deg); } }
+  </style>
+
+  <rect width="1280" height="640" rx="24" fill="#0a0a0c"/>
+
+  <!-- partículas -->
+  <g>
+    <circle class="p" cx="683" cy="184" r="1.8" fill="#ffffff" style="animation-duration:7s;animation-delay:-8s"/>
+    <circle class="p" cx="212" cy="404" r="2.4" fill="#ffffff" style="animation-duration:9s;animation-delay:-0s"/>
+    <circle class="p" cx="196" cy="474" r="1.8" fill="#ffffff" style="animation-duration:9s;animation-delay:-1s"/>
+    <circle class="p" cx="1148" cy="464" r="1" fill="#ffffff" style="animation-duration:9s;animation-delay:-10s"/>
+    <circle class="p" cx="1213" cy="93" r="2.4" fill="#ffffff" style="animation-duration:6s;animation-delay:-3s"/>
+    <circle class="p" cx="115" cy="600" r="1.2" fill="#ffffff" style="animation-duration:12s;animation-delay:-2s"/>
+    <circle class="p" cx="1127" cy="150" r="2.4" fill="#ffffff" style="animation-duration:8s;animation-delay:-1s"/>
+    <circle class="p" cx="1211" cy="614" r="1.2" fill="#ffffff" style="animation-duration:7s;animation-delay:-8s"/>
+    <circle class="p" cx="148" cy="607" r="1" fill="#ffffff" style="animation-duration:13s;animation-delay:-10s"/>
+    <circle class="p" cx="1108" cy="467" r="1.5" fill="#ffffff" style="animation-duration:13s;animation-delay:-5s"/>
+    <circle class="p" cx="633" cy="284" r="1.2" fill="#ffffff" style="animation-duration:7s;animation-delay:-9s"/>
+    <circle class="p" cx="634" cy="567" r="1.8" fill="#ffffff" style="animation-duration:13s;animation-delay:-4s"/>
+    <circle class="p" cx="169" cy="150" r="2.4" fill="#ffffff" style="animation-duration:8s;animation-delay:-12s"/>
+    <circle class="p" cx="720" cy="185" r="1.8" fill="#ffffff" style="animation-duration:6s;animation-delay:-10s"/>
+    <circle class="p" cx="178" cy="601" r="2.4" fill="#ffffff" style="animation-duration:11s;animation-delay:-11s"/>
+    <circle class="p" cx="737" cy="538" r="2.4" fill="#ffffff" style="animation-duration:7s;animation-delay:-1s"/>
+    <circle class="p" cx="572" cy="515" r="1" fill="#ffffff" style="animation-duration:10s;animation-delay:-10s"/>
+    <circle class="p" cx="1203" cy="486" r="1.5" fill="#ffffff" style="animation-duration:11s;animation-delay:-0s"/>
+    <circle class="p" cx="965" cy="393" r="1.2" fill="#ffffff" style="animation-duration:13s;animation-delay:-0s"/>
+    <circle class="p" cx="466" cy="324" r="1.2" fill="#ffffff" style="animation-duration:12s;animation-delay:-6s"/>
+    <circle class="p" cx="1036" cy="112" r="1.2" fill="#ffffff" style="animation-duration:12s;animation-delay:-8s"/>
+    <circle class="p" cx="589" cy="170" r="1.8" fill="#ffffff" style="animation-duration:12s;animation-delay:-5s"/>
+    <circle class="p" cx="799" cy="266" r="1.2" fill="#ffffff" style="animation-duration:8s;animation-delay:-2s"/>
+    <circle class="p" cx="495" cy="268" r="1" fill="#ffffff" style="animation-duration:8s;animation-delay:-4s"/>
+    <circle class="p" cx="597" cy="34" r="1.2" fill="#ffffff" style="animation-duration:11s;animation-delay:-9s"/>
+    <circle class="p" cx="1179" cy="356" r="1.2" fill="#ffffff" style="animation-duration:13s;animation-delay:-12s"/>
+    <circle class="p" cx="1165" cy="431" r="1.8" fill="#ffffff" style="animation-duration:12s;animation-delay:-1s"/>
+    <circle class="p" cx="1006" cy="440" r="1" fill="#ffffff" style="animation-duration:7s;animation-delay:-3s"/>
+    <circle class="p" cx="922" cy="196" r="1" fill="#ffffff" style="animation-duration:6s;animation-delay:-1s"/>
+    <circle class="p" cx="20" cy="610" r="1.2" fill="#ffffff" style="animation-duration:11s;animation-delay:-9s"/>
+    <circle class="p" cx="72" cy="102" r="1.2" fill="#ffffff" style="animation-duration:8s;animation-delay:-10s"/>
+    <circle class="p" cx="536" cy="385" r="2.4" fill="#ffffff" style="animation-duration:13s;animation-delay:-1s"/>
+    <circle class="p" cx="256" cy="529" r="1.8" fill="#ffffff" style="animation-duration:13s;animation-delay:-4s"/>
+    <circle class="p" cx="195" cy="177" r="1" fill="#ffffff" style="animation-duration:10s;animation-delay:-7s"/>
+    <circle class="p" cx="350" cy="558" r="1" fill="#ffffff" style="animation-duration:11s;animation-delay:-2s"/>
+    <circle class="p" cx="1132" cy="57" r="2.4" fill="#ffffff" style="animation-duration:7s;animation-delay:-11s"/>
+    <circle class="p" cx="554" cy="560" r="1.5" fill="#ffffff" style="animation-duration:11s;animation-delay:-12s"/>
+    <circle class="p" cx="476" cy="575" r="2.4" fill="#ffffff" style="animation-duration:9s;animation-delay:-9s"/>
+    <circle class="p" cx="419" cy="275" r="1.8" fill="#ffffff" style="animation-duration:9s;animation-delay:-8s"/>
+    <circle class="p" cx="1029" cy="394" r="1" fill="#ffffff" style="animation-duration:10s;animation-delay:-7s"/>
+    <circle class="p" cx="550" cy="228" r="2.4" fill="#ffffff" style="animation-duration:13s;animation-delay:-12s"/>
+    <circle class="p" cx="735" cy="403" r="1" fill="#ffffff" style="animation-duration:7s;animation-delay:-3s"/>
+    <circle class="p" cx="982" cy="231" r="1.5" fill="#ffffff" style="animation-duration:13s;animation-delay:-9s"/>
+    <circle class="p" cx="23" cy="520" r="1.5" fill="#ffffff" style="animation-duration:7s;animation-delay:-6s"/>
+    <circle class="p" cx="428" cy="519" r="1.2" fill="#ffffff" style="animation-duration:11s;animation-delay:-1s"/>
+    <circle class="p" cx="830" cy="504" r="1.8" fill="#ffffff" style="animation-duration:8s;animation-delay:-2s"/>
+    <circle class="p" cx="280" cy="58" r="1.2" fill="#ffffff" style="animation-duration:8s;animation-delay:-9s"/>
+    <circle class="p" cx="1240" cy="515" r="1.5" fill="#ffffff" style="animation-duration:8s;animation-delay:-0s"/>
+    <circle class="p" cx="49" cy="135" r="2.4" fill="#ffffff" style="animation-duration:12s;animation-delay:-3s"/>
+    <circle class="p" cx="452" cy="58" r="1.5" fill="#ffffff" style="animation-duration:10s;animation-delay:-8s"/>
+    <circle class="p" cx="512" cy="363" r="1.5" fill="#ffffff" style="animation-duration:8s;animation-delay:-0s"/>
+    <circle class="p" cx="744" cy="499" r="2.4" fill="#ffffff" style="animation-duration:8s;animation-delay:-8s"/>
+    <circle class="p" cx="330" cy="566" r="2.4" fill="#ffffff" style="animation-duration:13s;animation-delay:-12s"/>
+    <circle class="p" cx="395" cy="34" r="1.2" fill="#ffffff" style="animation-duration:8s;animation-delay:-7s"/>
+    <circle class="p" cx="266" cy="599" r="1" fill="#ffffff" style="animation-duration:13s;animation-delay:-12s"/>
+    <circle class="p" cx="237" cy="603" r="1" fill="#ffffff" style="animation-duration:9s;animation-delay:-4s"/>
+    <circle class="p" cx="106" cy="130" r="2.4" fill="#ffffff" style="animation-duration:6s;animation-delay:-12s"/>
+    <circle class="p" cx="149" cy="483" r="1.5" fill="#ffffff" style="animation-duration:10s;animation-delay:-7s"/>
+    <circle class="p" cx="1060" cy="576" r="1.8" fill="#ffffff" style="animation-duration:10s;animation-delay:-8s"/>
+    <circle class="p" cx="434" cy="488" r="1.2" fill="#ffffff" style="animation-duration:7s;animation-delay:-6s"/>
+  </g>
+
+  <g fill="#fff">
+    <use href="#star" class="tw fb" x="512" y="96"/>
+    <use href="#star" class="tw fb" x="1226" y="470" style="animation-delay:-1s"/>
+    <use href="#star" class="tw fb" x="60" y="500" style="animation-delay:-2s"/>
+    <use href="#star" class="tw fb" x="820" y="560" transform="scale(.999)" style="animation-delay:-1.5s"/>
+  </g>
+
+  <text x="72" y="64" font-size="16" fill="#77777d"><tspan fill="#f2f2f2" font-weight="600">Beimer Campos</tspan>  ·  backend &amp; developer tooling</text>
+  <text x="1208" y="64" font-size="16" fill="#77777d" text-anchor="end">github.com/dbeimer</text>
+
+  <!-- notas sueltas -->
+  <g font-size="15" font-style="italic" font-weight="500" fill="none" stroke-width="1.6" stroke-linecap="round">
+    <g transform="translate(250 112) rotate(-5)"><text fill="#2ecca4" stroke="none">just say “Eurus”</text><path stroke="#2ecca4" d="M122-4c18 0 26 8 26 22m-6-7 6 8 6-9"/></g>
+    <g transform="translate(540 208) rotate(3)"><text fill="#ff7b9c" stroke="none">no keys on disk</text><path stroke="#ff7b9c" d="M118-5c16-2 26 4 28 18m-7-6 7 7 5-9"/></g>
+    <g transform="translate(1010 520) rotate(6)"><text fill="#a99bff" stroke="none">AI that ships</text><path stroke="#a99bff" d="M-10-6c-16-2-26-10-26-24m-6 8 6-9 7 8"/></g>
+  </g>
+
+  <!-- Eurus -->
+  <g transform="translate(70 152) rotate(-5)"><g class="f1">
+    <rect width="400" height="280" rx="18" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".16"/>
+    <circle cx="24" cy="24" r="5.5" fill="#ff5f57"/><circle cx="43" cy="24" r="5.5" fill="#febc2e"/><circle cx="62" cy="24" r="5.5" fill="#28c840"/>
+    <text x="28" y="78" font-size="17" font-weight="600" fill="#f2f2f2">Eurus</text>
+    <g fill="#2ecca4">
+      <rect class="wb fb" x="92" y="66" width="2.5" height="12" rx="1.2" style="animation-delay:-.1s"/>
+      <rect class="wb fb" x="98" y="62" width="2.5" height="20" rx="1.2" style="animation-delay:-.5s"/>
+      <rect class="wb fb" x="104" y="58" width="2.5" height="28" rx="1.2" style="animation-delay:-.9s"/>
+      <rect class="wb fb" x="110" y="63" width="2.5" height="18" rx="1.2" style="animation-delay:-.3s"/>
+      <rect class="wb fb" x="116" y="59" width="2.5" height="26" rx="1.2" style="animation-delay:-.7s"/>
+      <rect class="wb fb" x="122" y="56" width="2.5" height="32" rx="1.2" style="animation-delay:-.2s"/>
+      <rect class="wb fb" x="128" y="61" width="2.5" height="22" rx="1.2" style="animation-delay:-.8s"/>
+      <rect class="wb fb" x="134" y="65" width="2.5" height="14" rx="1.2" style="animation-delay:-.4s"/>
+      <rect class="wb fb" x="140" y="60" width="2.5" height="24" rx="1.2" style="animation-delay:-1s"/>
+      <rect class="wb fb" x="146" y="66" width="2.5" height="12" rx="1.2" style="animation-delay:-.6s"/>
+      <rect class="wb fb" x="152" y="68" width="2.5" height="8" rx="1.2" style="animation-delay:-.15s"/>
+    </g>
+    <circle class="dot" cx="296" cy="72" r="4" fill="#2ecca4"/>
+    <text x="306" y="77" font-size="13" fill="#9a9aa0">Listening</text>
+    <text x="28" y="118" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#5b9bf0">YOU</text>
+    <text x="28" y="140" font-size="14.5" fill="#dcdce0">Eurus, ask Claude Code to run the tests.</text>
+    <text x="28" y="174" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#2ecca4">EURUS</text>
+    <text x="28" y="196" font-size="14.5" fill="#dcdce0">Done. I opened a session in the repo<tspan x="28" dy="21">and I'll tell you when it finishes.</tspan></text>
+    <!-- sticker -->
+    <g transform="translate(-18 246) rotate(4)">
+      <rect y="5" width="268" height="64" rx="18" opacity=".4"/>
+      <rect width="268" height="64" rx="18" fill="#b9f3e0"/>
+      <g transform="translate(10 10)"><image width="44" height="44" clip-path="url(#r11)" href="data:image/png;base64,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"/></g>
+      <text x="66" y="29" font-size="17" font-weight="700" fill="#0c0c0e">Eurus</text>
+      <text x="66" y="48" font-size="12" fill="#2d5c4f">voice assistant · macOS &amp; iOS</text>
+    </g>
+  </g></g>
+
+  <!-- Forjandi -->
+  <g transform="translate(836 122) rotate(6)"><g class="f3">
+    <rect width="380" height="264" rx="18" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".16"/>
+    <circle cx="24" cy="24" r="5.5" fill="#ff5f57"/><circle cx="43" cy="24" r="5.5" fill="#febc2e"/><circle cx="62" cy="24" r="5.5" fill="#28c840"/>
+    <rect x="120" y="12" width="150" height="24" rx="7" fill="#222226"/>
+    <text x="195" y="28.5" font-size="12" fill="#85858b" text-anchor="middle">forjandi.com</text>
+    <g class="spin fb"><svg x="28" y="68" width="26" height="26"><use href="#fj" fill="#f2f2f2"/></svg></g>
+    <text x="64" y="87" font-size="16" font-weight="600" fill="#f2f2f2">Forjandi</text>
+    <text x="28" y="140" font-size="25" font-weight="650" letter-spacing="-.4" fill="#f2f2f2">AI solutions that think<tspan x="28" dy="32" fill="#a99bff">like your business.</tspan></text>
+    <g font-size="12" fill="#a8a8ae">
+      <rect x="28" y="194" width="138" height="28" rx="14" fill="none" stroke="#3a3a40"/><text x="97" y="212.5" text-anchor="middle">Voice &amp; chat agents</text>
+      <rect x="174" y="194" width="96" height="28" rx="14" fill="none" stroke="#3a3a40"/><text x="222" y="212.5" text-anchor="middle">Automation</text>
+    </g>
+    <g transform="translate(126 258) rotate(-5)">
+      <rect y="5" width="250" height="64" rx="18" opacity=".4"/>
+      <rect width="250" height="64" rx="18" fill="#d9ccff"/>
+      <rect x="10" y="10" width="44" height="44" rx="11" fill="#0c0c0e"/>
+      <g class="spin fb"><svg x="20" y="20" width="24" height="24"><use href="#fj" fill="#f2f2f2"/></svg></g>
+      <text x="66" y="29" font-size="17" font-weight="700" fill="#0c0c0e">Forjandi</text>
+      <text x="66" y="48" font-size="12" fill="#4a3f7a">AI solutions for businesses</text>
+    </g>
+  </g></g>
+
+  <!-- fingerward (al frente) -->
+  <g transform="translate(452 240) rotate(3)"><g class="f2">
+    <rect width="340" height="252" rx="18" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".16"/>
+    <text x="170" y="50" font-size="16" font-weight="600" fill="#f2f2f2" text-anchor="middle">Authorize SSH key</text>
+    <g fill="#0e0e10" stroke="#36363c"><rect x="88" y="72" width="48" height="48" rx="12"/><rect x="204" y="72" width="48" height="48" rx="12"/></g>
+    <path d="M136 96h68" stroke="#44444a"/>
+    <g fill="none" stroke="#f2f2f2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(100 84)"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></g>
+      <g transform="translate(216 84)"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="#f2f2f2"/></g>
+    </g>
+    <g class="pop fb"><circle cx="170" cy="96" r="10" fill="#2ecca4"/><path d="M165.5 96.3l3.2 3.2 6-6.4" fill="none" stroke="#06231b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="170" y="150" font-size="13" fill="#9a9aa0" text-anchor="middle">Allow <tspan fill="#f2f2f2" font-weight="600">git</tspan> to use the key <tspan fill="#f2f2f2" font-weight="600">ssh github</tspan></text>
+    <rect x="62" y="170" width="216" height="42" rx="12" fill="#26262b" stroke="#3a3a40"/>
+    <circle class="pulse fb" cx="92" cy="191" r="14" fill="#ff5c8a"/>
+    <use href="#fp" x="80" y="179" stroke="#ffffff"/>
+    <text x="114" y="196" font-size="13.5" font-weight="600" fill="#f2f2f2">Approve with Touch ID</text>
+    <g transform="translate(46 234) rotate(-4)">
+      <rect y="5" width="272" height="64" rx="18" opacity=".4"/>
+      <rect width="272" height="64" rx="18" fill="#ffc9d4"/>
+      <rect x="10" y="10" width="44" height="44" rx="11" fill="#0c0c0e"/>
+      <use href="#fp" x="20" y="20" stroke="#f2f2f2"/>
+      <text x="66" y="29" font-size="17" font-weight="700" fill="#0c0c0e">fingerward</text>
+      <text x="66" y="48" font-size="12" fill="#7a3447">Bitwarden SSH agent · Touch ID</text>
+    </g>
+  </g></g>
+</svg>
